@@ -1,6 +1,6 @@
 # General Overview
 
-- A faction can launch **two faction trucks per day**.
+- A faction can launch **two faction trucks per day**, starting at reset.
 - One faction truck becomes available for every **80 personal trucks** collectively sent out by faction members.
 - Only **R4s and R5s** can launch faction trucks.
 - You should **never set someone else as a driver other than yourself**, since the driver has responsibilities that they need to be online to fulfill.
@@ -8,6 +8,8 @@
 ## Truck Availability Indicator
 
 A truck is available to be driven when a **steering wheel icon** appears above the faction truck inside your mansion screen. If someone's profile photo appears over the truck, they are already set as the driver.
+
+The truck we can take out is in the Truck #1 tab. Truck #2 is if someone pays for an extra truck, which can be sent out simultaneously with the regular truck. 
 
 &nbsp;
 
