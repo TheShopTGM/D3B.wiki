@@ -25,6 +25,7 @@ Once a truck becomes available or once a driver boards the truck, the truck will
 - When an R4 or R5 boards the truck, they become the **driver**.
 - Boarding starts a **4-hour countdown** before the truck departs.
 - The driver’s **default personal truck battle crew** is automatically selected to defend the truck (unless replaced by an honorary captain—more info on this below).
+- Once a driver is set, it can't be changed.
 
 ## Truck Structure
 
