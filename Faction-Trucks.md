@@ -144,7 +144,7 @@ If no one responds within 5 minutes:
 
 # Changing VIP Car Assignments
 
-Both the driver and VIP can see current assignments via a checkmark on the selected cars, but only the **driver** can change them
+Both the driver and VIP can see and change the current assignments via a checkmark on the selected cars
 
 ## Default Assignment
 
